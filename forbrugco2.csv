@@ -1,10 +1,10 @@
 type,value
-CO2,25 g CO₂/kWh
-Sol,42 MW
-Vind,6809 MW
-Forbrug,6271 MW
-Grøn,109 %
-Tid,2026-12-02T08:14:00
+CO2,27 g CO₂/kWh
+Sol,37 MW
+Vind,6829 MW
+Forbrug,6237 MW
+Grøn,110 %
+Tid,2026-12-02T08:19:00
 time,forecast CO₂
 09:00,80
 10:00,92
